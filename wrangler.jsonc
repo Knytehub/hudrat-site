@@ -1,0 +1,9 @@
+{
+  // Static-assets-only Worker: serves the Vite build output in ./dist.
+  // Cloudflare runs `npx wrangler deploy`; this config points it at the assets.
+  "name": "hudrat-site",
+  "compatibility_date": "2026-07-23",
+  "assets": {
+    "directory": "./dist"
+  }
+}
