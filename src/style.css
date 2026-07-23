@@ -417,6 +417,76 @@ a {
   font-size: 1.05rem;
 }
 
+/* Roadmap */
+.roadmap {
+  background: linear-gradient(180deg, var(--bg-2) 0%, var(--bg) 100%);
+}
+
+.road-list {
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: road;
+  display: grid;
+  gap: 0;
+}
+
+.road-item {
+  counter-increment: road;
+  display: grid;
+  grid-template-columns: auto auto 1fr auto;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+  position: relative;
+}
+
+.road-item::before {
+  content: counter(road, decimal-leading-zero);
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  min-width: 2ch;
+}
+
+.road-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid var(--muted);
+  background: transparent;
+  flex: none;
+}
+
+.road-item.is-done .road-dot {
+  background: var(--yellow);
+  border-color: var(--yellow);
+  box-shadow: 0 0 0 4px rgba(240, 194, 26, 0.16);
+}
+
+.road-body {
+  color: var(--muted);
+  font-size: 1.02rem;
+}
+
+.road-body strong {
+  color: var(--ink);
+  font-weight: 650;
+}
+
+.road-tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #141414;
+  background: var(--yellow);
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+}
+
 /* Buy */
 .buy {
   background: var(--bg-2);
